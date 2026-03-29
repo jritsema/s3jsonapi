@@ -1,0 +1,7 @@
+app
+*.swp
+*.test
+*.out
+.vscode
+tmp
+.envrc
